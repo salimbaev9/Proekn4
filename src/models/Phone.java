@@ -8,6 +8,9 @@ public class Phone {
     private String brand;
     private List<Contact> contacts;
 
+    public Phone() {
+    }
+
     public Phone(Long id, String name, String brand, List<Contact> contacts) {
         this.id = id;
         this.name = name;
